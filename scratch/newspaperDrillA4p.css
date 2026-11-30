@@ -1,4 +1,4 @@
-﻿article, aside, dialog, figure, footer, header, hgroup, menu, nav, section { display: block; }
+article, aside, dialog, figure, footer, header, hgroup, menu, nav, section { display: block; }
 
 /* あまり意味ないっぽい設定 */
 @page {
@@ -62,42 +62,50 @@ main {
  section.Sheet { /* 用紙 */
   background-color:white;
   width:210mm; /* A4 タテ */
-/*  height:297mm; /* A4 タテ */
   height:297mm; /* A4 タテ */
   border:1px white solid; /* これをつけないとなぜかページ送りされてしまう */
   page-break-after: always;
  }
 }
-ol li {
-	list-style-type: none;
-	counter-increment: cnt;
-    padding-left:5mm;
+div#divAbstract {
+    background-image: url(gridline.svg);
+    background-repeat: repeat;
+    width: 172mm;
+    height: 20mm;
+/*    border:1px red dashed; */
+    margin-left:15mm ;
 }
-ol li::before {
-	content: "(" counter(cnt) ")";
+div#divDiscussion {
+    background-image: url(gridline.svg);
+    background-repeat: repeat;
+    width: 172mm;
+    height: 80mm;
+/*    border:1px red dashed; */
+    margin-left:15mm ;
 }
-span.spnQItem {
-    font-size: larger;
-    padding-left:5mm;
+span#spanAbstract30 {
+    position: relative; top:15mm; left:32mm;
+    font-size:xx-small;
 }
-li.Left {
-/*    padding-bottom:110mm; */
-    padding-bottom:109mm;
-    float: left;
-    width: 100mm;
+span#spanAbstract50 {
+    position: relative; top:15mm; left:166mm;
+    font-size:xx-small;
 }
-li.Right {
-/*    padding-bottom:110mm; */
-    padding-bottom:109mm;
+span#spanDiscussion100 {
+    position: relative; top:35mm; left:169mm;
+    font-size:xx-small;
 }
-section#secBottom {
-    clear:both;
-    font-size:small;
-    padding:2mm 10mm;
+span#spanDiscussion200 {
+    position: relative; top:75mm; left:164mm;
+    font-size:xx-small;
 }
-
 h1 {
-    padding:15mm;
+    font-size:small;
+    font-weight:normal;
+    padding:5mm 15mm 0 15mm;
+}
+h1#h1First{
+   padding-top:160mm; 
 }
 
 /* フッタ部 */

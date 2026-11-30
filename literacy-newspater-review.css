@@ -1,0 +1,112 @@
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+body {
+  margin: 0;
+}
+
+header {
+  font-family: sans-serif;
+}
+
+@media screen {
+  body {
+    background: #eee;
+  }
+
+  header {
+    margin: 5px;
+    padding: 10px 15px;
+    color: #fff;
+    background: #000;
+    border-radius: 8px;
+  }
+
+  section.Sheet {
+    box-sizing: border-box;
+    width: 210mm;
+    height: 297mm;
+    margin: 5mm;
+    background: #fff;
+    box-shadow: 0 0.5mm 2mm rgba(0, 0, 0, 0.3);
+  }
+}
+
+@media print {
+  body {
+    background: #fff;
+  }
+
+  header {
+    display: none;
+  }
+
+  section.Sheet {
+    box-sizing: border-box;
+    width: 210mm;
+    height: 297mm;
+    margin: 0;
+    box-shadow: none;
+  }
+}
+
+div#divAbstract,
+div#divDiscussion {
+  position: relative;
+  background-image: url("./gridline.svg");
+  background-repeat: repeat;
+  margin-left: 15mm;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+div#divAbstract {
+  width: 172mm;
+  height: 20mm;
+}
+
+div#divDiscussion {
+  width: 172mm;
+  height: 80mm;
+}
+
+span#spanAbstract30 {
+  position: absolute;
+  top: 15mm;
+  left: 32mm;
+  font-size: xx-small;
+}
+
+span#spanAbstract50 {
+  position: absolute;
+  top: 15mm;
+  left: 166mm;
+  font-size: xx-small;
+}
+
+span#spanDiscussion100 {
+  position: absolute;
+  top: 35mm;
+  left: 169mm;
+  font-size: xx-small;
+}
+
+span#spanDiscussion200 {
+  position: absolute;
+  top: 75mm;
+  left: 164mm;
+  font-size: xx-small;
+}
+
+h1 {
+  margin: 0;
+  padding: 5mm 15mm 0;
+  font-size: small;
+  font-weight: normal;
+}
+
+h1#h1First {
+  padding-top: 160mm;
+}

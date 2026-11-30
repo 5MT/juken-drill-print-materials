@@ -1,0 +1,45 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+<meta charset="UTF-8" />
+<link rel="stylesheet" type="text/css" href="./math-long-division.css" />
+<script type="text/javascript" src="./math-long-division.js" ></script>
+<title>Calculation Drill</title>
+</head>
+
+<body onload="body_OnLoad()" >
+
+<header>
+ <strong>Calculation Drill</strong>
+ <span id="spnInput">
+  <label for="tbx_NumberOfDigit">Digit :</label>
+  <input type="number" id="tbx_NumberOfDigit" min="1" step="1" />
+  <label for="tbx_NumberOfPages">Pages :</label>
+  <input type="number" id="tbx_NumberOfPages" min="1" step="1" />
+ </span>
+</header>
+
+<main id="mainSheets"></main>
+
+<template id="tplSheet">
+<section class="Sheet" >
+  <h1>除算練習問題</h1>
+  <p class="pInstructions">
+    小数点以下 4 桁目を四捨五入し、小数点以下 3 桁までの少数で答えよう。
+  </p>
+  <ol class="olDivisionQuestions">
+    <li class="Left"><span class="spnQItem"></span></li>
+    <li class="Right"><span class="spnQItem"></span></li>
+    <li class="Left"><span class="spnQItem"></span></li>
+    <li class="Right"><span class="spnQItem"></span></li>
+  </ol>
+  <section class="secAnswer" aria-label="解答">
+    <div class="divAnswers"></div>
+  </section>
+</section>
+</template>
+
+</body>
+
+</html>

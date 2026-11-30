@@ -1,0 +1,6 @@
+<?xml version="1.0" ?>
+<svg xmlns="http://www.w3.org/2000/svg" width="7mm" height="10mm">
+ <line x1="0" y1="6.5mm" x2="7mm" y2="6.5mm" stroke="black" stroke-width="0.5pt" />
+ <line x1="7mm" y1="6.5mm" x2="7mm" y2="4.5mm" stroke="black" stroke-width="0.5pt" />
+ <line x1="0mm" y1="6.5mm" x2="0" y2="4.5mm" stroke="black" stroke-width="0.5pt" />
+</svg>
