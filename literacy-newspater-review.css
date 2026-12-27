@@ -28,7 +28,7 @@ header {
     box-sizing: border-box;
     width: 210mm;
     height: 297mm;
-    margin: 5mm;
+    margin: 5mm auto;
     background: #fff;
     box-shadow: 0 0.5mm 2mm rgba(0, 0, 0, 0.3);
   }
@@ -57,52 +57,56 @@ div#divDiscussion {
   position: relative;
   background-image: url("./gridline.svg");
   background-repeat: repeat;
-  margin-left: 15mm;
+  margin: 0 auto;
   -webkit-print-color-adjust: exact;
   print-color-adjust: exact;
 }
 
 div#divAbstract {
-  width: 172mm;
+  width: 175mm;
   height: 20mm;
 }
 
 div#divDiscussion {
-  width: 172mm;
+  width: 175mm;
   height: 80mm;
 }
 
 span#spanAbstract30 {
   position: absolute;
-  top: 15mm;
-  left: 32mm;
+  top: 17mm;
+  right: 140mm;
   font-size: xx-small;
+  line-height: 1;
 }
 
 span#spanAbstract50 {
   position: absolute;
-  top: 15mm;
-  left: 166mm;
+  top: 17mm;
+  right: 0;
   font-size: xx-small;
+  line-height: 1;
 }
 
 span#spanDiscussion100 {
   position: absolute;
-  top: 35mm;
-  left: 169mm;
+  top: 37mm;
+  right: 0;
   font-size: xx-small;
+  line-height: 1;
 }
 
 span#spanDiscussion200 {
   position: absolute;
-  top: 75mm;
-  left: 164mm;
+  top: 77mm;
+  right: 0;
   font-size: xx-small;
+  line-height: 1;
 }
 
 h1 {
   margin: 0;
-  padding: 5mm 15mm 0;
+  padding: 5mm 17.5mm 0;
   font-size: small;
   font-weight: normal;
 }
